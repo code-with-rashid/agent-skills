@@ -76,7 +76,7 @@ Copy-Item -Recurse "$env:TEMP\mental-model\skills\mental-model" "$HOME\.agents\s
 
 Or install straight from the repo:
 
-- Any of these tools, with GitHub CLI 2.90+:
+- Any of these tools, with GitHub CLI 2.106+ (security fixes for `gh skill`):
   `gh skill install code-with-rashid/mental-model mental-model --agent <tool> --scope user`
   (`<tool>` is e.g. `github-copilot`, `codex`, `cursor`, `gemini-cli`, `antigravity-cli`, `claude-code`).
 - Gemini CLI: `gemini skills install https://github.com/code-with-rashid/mental-model.git --path skills/mental-model`
